@@ -55,12 +55,14 @@
 ### Export
 `export free` - Speichert eine die CSV-Datei *free.csv* im Arbeitsverzeichnis ab mit leeren Stellplätzen.
 
-`export empty` - Speichert eine die CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
+`export empty `- Speichert eine die CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
+
+`export filled` - Speichert eine die CSV-Datei *filled.csv* im Arbeitsverzeichnis ab mit gefüllten Paletten.
 
 `export defekt` - Speichert eine die CSV-Datei *defekt.csv* im Arbeitsverzeichnis ab mit defekten Stellplätzen.
 
 ### Backup
-`backup` - Speichert *paletten.csv* im Arbeitsverzeichnis ab. Es werden nur veränderte Paletten gespeichert.
+`backup` - Speichert *paletten.csv* im Arbeitsverzeichnis ab. Es werden alle veränderten Paletten gespeichert.
 
 ### Exit
 `exit` - Beendet das Programm.
