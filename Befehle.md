@@ -37,7 +37,7 @@
 `set-anzahl <PID> <Anzahl>` - Speichert die Anzahl für die Ware auf der Palette.
 
 ### List-Temp
-`list-temp` - Listet die Werte von den Temperatursensoren auf.
+`list-temp` - Listet die Werte von den Temperatursensoren auf. Wenn die Temperatur bei einem Sensor 18°C überschreitet wird eine Warnung anzgezeigt.
 
 ### Update-Temp
 `update-temp` <SID> <Temperatur> - Gibt die Temperatur für den ausgewählten Sensor an.
