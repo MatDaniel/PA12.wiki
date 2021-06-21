@@ -4,13 +4,15 @@
  - [Get-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#get-palette)
  - [Set-Defekt](https://github.com/MatDaniel/PA12/wiki/Befehle#set-defekt)
  - [Set-Anzahl](https://github.com/MatDaniel/PA12/wiki/Befehle#set-anzahl)
- - [Exit](https://github.com/MatDaniel/PA12/wiki/Befehle#exit)
  - [List-Temp](https://github.com/MatDaniel/PA12/wiki/Befehle#list-temp)
  - [Update-Temp](https://github.com/MatDaniel/PA12/wiki/Befehle#update-temp)
  - [Swap-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#swap-palette)
  - [Transfer-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#transfer-palette)
  - [Set-Lagerbedingungen](https://github.com/MatDaniel/PA12/wiki/Befehle#set-lagerbedingungen)
  - [Remove-Lagerbedingungen](https://github.com/MatDaniel/PA12/wiki/Befehle#remove-lagerbedingungen)
+ - [Export](https://github.com/MatDaniel/PA12/wiki/Befehle#export)
+ - [Backup](https://github.com/MatDaniel/PA12/wiki/Befehle#backup)
+ - [Exit](https://github.com/MatDaniel/PA12/wiki/Befehle#exit)
 ## Befehle
 ### Help
 `help` - Zeigt alle Befehle an.
