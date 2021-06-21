@@ -23,7 +23,7 @@
 `get-palette <Regal> <Reihe> <Zelle>` - Zeigt die Informationen zur Palette an, sucht sie über die Regal-Position.
 
 ### Set-Ware
-`set-ware <PID> <Ware> [Anzahl = 1]` 
+`set-ware <PID> <Ware> [Anzahl = 1]` - 
 ### Remove-Ware
 `remove-ware <PID>`
 ### Set-Defekt
