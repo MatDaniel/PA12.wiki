@@ -53,13 +53,13 @@
 `remove-lagerbedingungen <PID>` - Löscht die Lagerbedingungen.
 
 ### Export
-`export free` - Speichert eine die CSV-Datei *free.csv* im Arbeitsverzeichnis ab mit leeren Stellplätzen.
+`export free` - Speichert eine CSV-Datei *free.csv* im Arbeitsverzeichnis ab mit leeren Stellplätzen.
 
-`export empty `- Speichert eine die CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
+`export empty `- Speichert eine CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
 
-`export filled` - Speichert eine die CSV-Datei *filled.csv* im Arbeitsverzeichnis ab mit gefüllten Paletten.
+`export filled` - Speichert eine CSV-Datei *filled.csv* im Arbeitsverzeichnis ab mit gefüllten Paletten.
 
-`export defekt` - Speichert eine die CSV-Datei *defekt.csv* im Arbeitsverzeichnis ab mit defekten Stellplätzen.
+`export defekt` - Speichert eine CSV-Datei *defekt.csv* im Arbeitsverzeichnis ab mit defekten Stellplätzen.
 
 ### Backup
 `backup` - Speichert *paletten.csv* im Arbeitsverzeichnis ab. Es werden alle veränderten Paletten gespeichert.
