@@ -31,7 +31,7 @@
 `remove-ware <PID>` - Löscht die Warenbezeichnung.
 
 ### Set-Defekt
-`set-defekt <PID> <True/False>` - Speichert ab, ob die Palette Defekt ist. Somit kann keine Wahre mehr eingelagert werden.
+`set-defekt <PID> <True/False>` - Speichert ab, ob der Stellplatz defekt ist. Dient nur zur Information, Ware kann weiterhin eingelagert werden.
 
 ### Set-Anzahl
 `set-anzahl <PID> <Anzahl>` - Speichert die Anzahl für die Ware auf der Palette.
