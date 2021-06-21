@@ -30,8 +30,6 @@
 `set-defekt <PID> <True/False>`
 ### Set-Anzahl
 `set-anzahl <PID> <Anzahl>`
-### Exit
-`exit`
 ### List-Temp
 `list-temp`
 ### Update-Temp
@@ -44,3 +42,5 @@
 `set-lagerbedingungen <PID> <Bedingungen>`
 ### Remove-Lagerbedingungen
 `remove-lagerbedingungen <PID>`
+### Exit
+`exit` - Beendet das Programm.
