@@ -23,24 +23,44 @@
 `get-palette <Regal> <Reihe> <Zelle>` - Zeigt die Informationen zur Palette an, sucht sie über die Regal-Position.
 
 ### Set-Ware
-`set-ware <PID> <Ware> [Anzahl = 1]` - 
+`set-ware <PID> <Ware> [Anzahl = 1]` - Fügt die Warenbezeichnung und Warenanzahl zur Palette hinzu. Falls man die Anzahl nicht angibt wird dafür automatisch die 1 gespeichtert.
+
 ### Remove-Ware
-`remove-ware <PID>`
+`remove-ware <PID>` - Löscht die Warenbezeichnung.
+
 ### Set-Defekt
-`set-defekt <PID> <True/False>`
+`set-defekt <PID> <True/False>` - Speichert ab, ob die Palette Defekt ist. Somit kann keine Wahre mehr eingelagert werden.
+
 ### Set-Anzahl
-`set-anzahl <PID> <Anzahl>`
+`set-anzahl <PID> <Anzahl>` - Speichert die Anzahl für die Ware auf der Palette.
+
 ### List-Temp
-`list-temp`
+`list-temp` - Listet die Werte von den Temperatursensoren auf.
+
 ### Update-Temp
-`update-temp`
+`update-temp` <SID> <Temperatur> - Gibt die Temperatur für den ausgewählten Sensor an.
+
 ### Swap-Palette
-`swap-palette <A-PID> <B-PID>`
+`swap-palette <A-PID> <B-PID>` - Tauscht Palette *A* mit Palette *B*.
+
 ### Transfer-Palette
-`swap-palette <Src-PID> <Dst-PID>`
+`transfer-palette <Src-PID> <Dst-PID>` - Verschiebt die Werte von Palette *A* auf den Platz von Palette *B* , wobei die Werte von Palette *B* gelöscht werden.
+
 ### Set-Lagerbedingungen
-`set-lagerbedingungen <PID> <Bedingungen>`
+`set-lagerbedingungen <PID> <Bedingungen>` - Speichert die Bedningungen (z.B. Mindesthaltbarkeitsdatum) für die ausgewählte Palette.   
+
 ### Remove-Lagerbedingungen
-`remove-lagerbedingungen <PID>`
+`remove-lagerbedingungen <PID>` - Löscht die Lagerbedingungen.
+
+### Export
+`export free` - Speichert eine die CSV-Datei *free.csv* im Arbeitsverzeichnis ab mit leeren Stellplätzen.
+
+`export empty` - Speichert eine die CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
+
+`export defekt` - Speichert eine die CSV-Datei *defekt.csv* im Arbeitsverzeichnis ab mit defekten Stellplätzen.
+
+### Backup
+`backup` - Speichert *paletten.csv* im Arbeitsverzeichnis ab. Es werden nur veränderte Paletten gespeichert.
+
 ### Exit
 `exit` - Beendet das Programm.
