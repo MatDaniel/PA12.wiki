@@ -55,7 +55,7 @@
 ### Export
 `export free` - Speichert eine CSV-Datei *free.csv* im Arbeitsverzeichnis ab mit leeren Stellplätzen.
 
-`export empty `- Speichert eine CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
+`export empty`- Speichert eine CSV-Datei *empty.csv* im Arbeitsverzeichnis ab mit leeren Paletten.
 
 `export filled` - Speichert eine CSV-Datei *filled.csv* im Arbeitsverzeichnis ab mit gefüllten Paletten.
 
