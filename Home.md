@@ -12,7 +12,7 @@ Technische Daten:
 Mit [Get-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#get-palette) kann man Informatioen zu jeder Palette bekommen. Um ein Produkt einzulagern, nutzt man [Set-Ware](https://github.com/MatDaniel/PA12/wiki/Befehle#set-ware). Die Lagerbedingungen können mit [Set-Lagerbedingungen](https://github.com/MatDaniel/PA12/wiki/Befehle#set-lagerbedingungen) gesetzt werden. Die Anzahl im nachhinein ändert man mit [Set-Anzahl](https://github.com/MatDaniel/PA12/wiki/Befehle#set-anzahl).
 Um die Lagerbedingungen zu löschen, benutzt man [Remove-Lagerbedingungen](https://github.com/MatDaniel/PA12/wiki/Befehle#remove-lagerbedingungen). Um die Ware von der Palette zu nehmen, benutzt man [Remove-Ware](https://github.com/MatDaniel/PA12/wiki/Befehle#remove-ware).
 
-Die Defektmarkierung eines Stellplatzes kamm mit [Set-Defekt](https://github.com/MatDaniel/PA12/wiki/Befehle#set-defekt) eingestellt werden.
+Die Defektmarkierung eines Stellplatzes kann mit [Set-Defekt](https://github.com/MatDaniel/PA12/wiki/Befehle#set-defekt) eingestellt werden.
 
 Mit [Swap-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#swap-palette) und [Transfer-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#transfer-palette) verschiebt und ordnet man die Paletten an.
 
