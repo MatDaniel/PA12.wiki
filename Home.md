@@ -14,7 +14,7 @@ Um die Lagerbedingungen zu löschen, benutzt man [Remove-Lagerbedingungen](https
 
 Die Defektmarkierung eines Stellplatzes kann mit [Set-Defekt](https://github.com/MatDaniel/PA12/wiki/Befehle#set-defekt) eingestellt werden.
 
-Mit [Swap-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#swap-palette) und [Transfer-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#transfer-palette) verschiebt und ordnet man die Paletten an.
+Mit [Swap-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#swap-palette) und [Transfer-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#transfer-palette) verschiebt und ordnet man die Paletten im Lager an.
 
 Um sich ein besseren Überblick über's Lager zu verschaffen, kann [Export](https://github.com/MatDaniel/PA12/wiki/Befehle#export) und [Backup](https://github.com/MatDaniel/PA12/wiki/Befehle#backup) genutzt werden, die jeweils CSV-Dateien mit Paletten/Stellplätzen im Format {ID, Anzahl, Name, Lagerbedingungen, Defekt} erstellen.
 
