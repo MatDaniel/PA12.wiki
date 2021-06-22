@@ -2,6 +2,8 @@
 ## Verzeichnis
  - [Help](https://github.com/MatDaniel/PA12/wiki/Befehle#help)
  - [Get-Palette](https://github.com/MatDaniel/PA12/wiki/Befehle#get-palette)
+ - [Set-Ware](https://github.com/MatDaniel/PA12/wiki/Befehle#set-ware)
+ - [Remove-Ware](https://github.com/MatDaniel/PA12/wiki/Befehle#remove-ware)
  - [Set-Defekt](https://github.com/MatDaniel/PA12/wiki/Befehle#set-defekt)
  - [Set-Anzahl](https://github.com/MatDaniel/PA12/wiki/Befehle#set-anzahl)
  - [List-Temp](https://github.com/MatDaniel/PA12/wiki/Befehle#list-temp)
