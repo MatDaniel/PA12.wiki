@@ -42,7 +42,7 @@
 `list-temp` - Listet die Werte von den Temperatursensoren auf. Wenn die Temperatur bei einem Sensor 18°C überschreitet, wird eine Warnung anzgezeigt.
 
 ### Update-Temp
-`update-temp` <SID> <Temperatur> - Gibt die Temperatur für den ausgewählten Sensor an.
+`update-temp <SID> <Temperatur>` - Gibt die Temperatur für den ausgewählten Sensor an.
 
 ### Swap-Palette
 `swap-palette <A-PID> <B-PID>` - Tauscht Palette *A* mit Palette *B*.
